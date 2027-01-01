@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "flyingboat",
+  "version": "${version}",
+  "name": "Flying Boat Pro",
+  "description": "Полноценный полёт на лодке в Minecraft 26.3 с переключением на клавишу Z.",
+  "authors": [
+    "CustomMod"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.example.flyingboat.FlyingBoatClient"
+    ]
+  },
+  "mixins": [
+    "flyingboat.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
